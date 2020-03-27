@@ -16,12 +16,12 @@
 [Inputs]: Input
 
 <!-- Classes -->
-[GameObject]: class/GameObject
-[Component]: class/Component
-[Animator]: class/Animator
-[Sprite]: class/Sprite
-[Sound]: class/Sound
-[Resource]: class/Resource
+[GameObject]: /class/GameObject
+[Component]: /class/Component
+[Animator]: /class/Animator
+[Sprite]: /class/Sprite
+[Sound]: /class/Sound
+[Resource]: /class/Resource
 
 <!-- Structs -->
 [Structs]: structs/Structs
