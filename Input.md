@@ -66,6 +66,38 @@ Smaller numbers mean faster in this context
 The first key represents the input mode where
 { GAMEPAD: 0, KEYBOARD: 1 }
 
-<sub>See also [KeyboardEvent.code](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code), [GamepadButton](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad/axes)</sub>
+<sub>See also [KeyboardEvent.code], [GamepadButton]</sub>
 
-[Back to Sections](../ReadMe.md)
+[Back to Sections]
+
+<!-- Files -->
+[Quick Start]: Tutorial.md
+[Inputs]: Input.md
+
+<!-- Classes -->
+[Component]: /class/Component.md
+[Animator]: /class/Animator.md
+[Sprite]: /class/Sprite.md
+[Sound]: /class/Sound.md
+[Resource]: /class/Resource.md
+
+<!-- Structs -->
+[Vector2]: /structs/Vector2.md
+[Rect]: /structs/Rect.md
+[Sprite Labels]: /structs/SpriteLabel.md
+
+<!-- Misc -->
+[Back to Sections]: /Home.md
+
+<!-- External Links -->
+[Boolean]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean
+[Number]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number
+[String]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String
+
+[Element]: https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement
+[AudioElement]: https://developer.mozilla.org/en-US/docs/Web/API/HTMLAudioElement
+[Image]: https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement
+[Promise]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
+
+[KeyboardEvent.code]: https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code
+[GamepadButton]: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad/axes

@@ -1,9 +1,10 @@
-# EmptySection
-<sub>Extends [](./.md)</sub>
+# Animator
 
-<sub>Implementing classes: [](./.md)</sub>
+<sub>Extends [Component]</sub>
 
-A short description of the object
+Base class for animators.
+
+**EVERY OBJECT CAN ONLY HAVE 1 ANIMATOR** 
 
 ## Properties
 | Name | Description | Type |
@@ -21,4 +22,6 @@ A short description of the object
 ```
 <sub>See also [](../)</sub>
 
-[Back to Sections](../../ReadMe.md)
+[Back to Sections]
+
+!include _Links.md

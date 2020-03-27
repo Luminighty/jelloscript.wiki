@@ -1,5 +1,5 @@
 # Sprites
-<sub>Extends [Resource](./Resource.md)</sub>
+<sub>Extends [Resource]</sub>
 
 Sprites are used to show images for the player.
 A Sprite can consist of only one sprite, or it can be a sprite sheet.
@@ -7,19 +7,19 @@ A Sprite can consist of only one sprite, or it can be a sprite sheet.
 ## Properties
 | Name | Description | Type |
 | ------- | --- | --- |
-| element | \<img> element for the sprite, loads if it was unloaded | [Image](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement)
-| path    | A string used for the element's src attribute | [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
-| size | Size of the sprite | [Vector2](../structs/Vector2.md)
-| offset | Offset between sprites for a sprite sheet | [Vector2](../structs/Vector2.md)
-| pivot | The rendering pivot in percentages | [Vector2](../structs/Vector2.md)
-| labels | The labels for specific sprites on the sheet | [Sprite Labels](../structs/SpriteLabel.md)
+| element | \<img> element for the sprite, loads if it was unloaded | [Image] |
+| path    | A string used for the element's src attribute | [String] |
+| size | Size of the sprite | [Vector2] |
+| offset | Offset between sprites for a sprite sheet | [Vector2] |
+| pivot | The rendering pivot in percentages | [Vector2] |
+| labels | The labels for specific sprites on the sheet | [Sprite Labels] |
 ## Methods
 | Name | Description | Returns |
 | --- | --- | --- |
 | load   | Loads the \<img> element. Getting element will load it automatically |
 | unload | Unloads the element |
-| getSpriteRect | Returns the rect for the sprite | [Rect](../structs/Rect.md) |
-| getSpriteFromLabel | Returns a rect using one of the sprite's label | [Rect](../structs/Rect.md)
+| getSpriteRect | Returns the rect for the sprite | [Rect] |
+| getSpriteFromLabel | Returns a rect using one of the sprite's label | [Rect]
 
 ## Usage Example:
 
@@ -100,6 +100,39 @@ Having this as the spritemap
 !["sprite map"](../img/spritemap.png) (Note the purple offset between the sprites)
 the function would return the bottom-right sprite. The label `"down"` points to the bottom-left sprite, and offsetX shifts it to the right by one.
 
-<sub>See also [Sprite Labels](../structs/SpriteLabel.md), [Rect](../structs/Rect.md), [Vector2](../structs/Vector2.md), [Image](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement)</sub>
+<sub>See also [Sprite Labels], [Rect], [Vector2], [Image], [String]</sub>
 
-[Back to Sections](../../ReadMe.md)
+[Back to Sections]
+
+
+<!-- Files -->
+[Quick Start]: Tutorial.md
+[Inputs]: Input.md
+
+<!-- Classes -->
+[Component]: /class/Component.md
+[Animator]: /class/Animator.md
+[Sprite]: /class/Sprite.md
+[Sound]: /class/Sound.md
+[Resource]: /class/Resource.md
+
+<!-- Structs -->
+[Vector2]: /structs/Vector2.md
+[Rect]: /structs/Rect.md
+[Sprite Labels]: /structs/SpriteLabel.md
+
+<!-- Misc -->
+[Back to Sections]: /Home.md
+
+<!-- External Links -->
+[Boolean]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean
+[Number]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number
+[String]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String
+
+[Element]: https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement
+[AudioElement]: https://developer.mozilla.org/en-US/docs/Web/API/HTMLAudioElement
+[Image]: https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement
+[Promise]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
+
+[KeyboardEvent.code]: https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code
+[GamepadButton]: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad/axes

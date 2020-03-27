@@ -1,24 +1,24 @@
 # Sound
-<sub>Extends [Resource](./Resource.md)</sub>
+<sub>Extends [Resource]</sub>
 
 Sounds are used to play sound effects or music for the player.
 
 ## Properties
 | Name | Description | Type |
 | --- | --- | --- |
-| element | The DOM element, if it's value is null when trying to acces it, it'll load it first | [AudioElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLAudioElement) |
-| path | The resource's physical file path | [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) |
-| paused | Whenever the audio is paused or not | [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) |
-| volume | The volume of the sound in the interval [0, 1] | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) |
-| muted | Whenever the audio is muted or not | [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) |
-| duration | The length of the sound (readonly) | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) |
-| loop | Whenever the audio is looping or not | [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) |
-| currentTime | The current playback time in seconds | [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) |
+| element | The DOM element, if it's value is null when trying to acces it, it'll load it first | [AudioElement] |
+| path | The resource's physical file path | [String] |
+| paused | Whenever the audio is paused or not | [Boolean] |
+| volume | The volume of the sound in the interval [0, 1] | [Number] |
+| muted | Whenever the audio is muted or not | [Boolean] |
+| duration | The length of the sound (readonly) | [Number] |
+| loop | Whenever the audio is looping or not | [Boolean] |
+| currentTime | The current playback time in seconds | [Number] |
 
 ## Methods
 | Name | Description | Returns |
 | --- | --- | --- |
-| play(time=0) | Plays the sound from `time` | [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) |
+| play(time=0) | Plays the sound from `time` | [Promise] |
 | playOnce(volume, time=0) | Plays the sound once from `time` with setting the volume to `volume`. Used for sound effects that can played at the same time. |  |
 | resume | Shorthand for `sound.paused = false;` |  |
 
@@ -39,6 +39,38 @@ sound.volume = 0.8;
 sound.play();
 ```
 
-<sub>See also [AudioElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLAudioElement), [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String), [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean), [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number), [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)</sub>
+<sub>See also [AudioElement], [String], [Boolean], [Number], [Promise]</sub>
 
-[Back to Sections](../../ReadMe.md)
+[Back to Sections]
+
+<!-- Files -->
+[Quick Start]: Tutorial.md
+[Inputs]: Input.md
+
+<!-- Classes -->
+[Component]: /class/Component.md
+[Animator]: /class/Animator.md
+[Sprite]: /class/Sprite.md
+[Sound]: /class/Sound.md
+[Resource]: /class/Resource.md
+
+<!-- Structs -->
+[Vector2]: /structs/Vector2.md
+[Rect]: /structs/Rect.md
+[Sprite Labels]: /structs/SpriteLabel.md
+
+<!-- Misc -->
+[Back to Sections]: /Home.md
+
+<!-- External Links -->
+[Boolean]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean
+[Number]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number
+[String]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String
+
+[Element]: https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement
+[AudioElement]: https://developer.mozilla.org/en-US/docs/Web/API/HTMLAudioElement
+[Image]: https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement
+[Promise]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
+
+[KeyboardEvent.code]: https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code
+[GamepadButton]: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad/axes

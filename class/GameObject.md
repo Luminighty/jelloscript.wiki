@@ -5,14 +5,14 @@ The super class for every GameObject
 ## Properties
 | Name | Description | Type |
 | --- | --- | --- |
-| position | The position of the object  | [Vector2](../structs/Vector2.md) |
-| size | The size of the object, this is used for collision and rendering by default  | [Vector2](../structs/Vector2.md) |
-| enabled | If set to false the object won't call Update() and won't be shown in the game | [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
-| hidden | If set to true the object won't be rendered, however it'll still call the Update() method | [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
-| sprite | The sprite to be rendered | [Sprite](./Sprite.md)
-| spriteRect | Stores the sprite's rect, should be updated when sprite is called | [Rect](../structs/Rect.md)
-| spriteFlipX | True if the sprite should be flipped on the X axis | [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
-| spriteFlipY | True if the sprite should be flipped on the Y axis | [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
+| position | The position of the object  | [Vector2] |
+| size | The size of the object, this is used for collision and rendering by default  | [Vector2] |
+| enabled | If set to false the object won't call Update() and won't be shown in the game | [Boolean]
+| hidden | If set to true the object won't be rendered, however it'll still call the Update() method | [Boolean]
+| sprite | The sprite to be rendered | [Sprite]
+| spriteRect | Stores the sprite's rect, should be updated when sprite is called | [Rect]
+| spriteFlipX | True if the sprite should be flipped on the X axis | [Boolean]
+| spriteFlipY | True if the sprite should be flipped on the Y axis | [Boolean]
 ## Methods
 | Name | Description | Returns |
 | --- | --- | --- |
@@ -53,6 +53,38 @@ export default class Player extends GameObject {
 GameObject.init(new Player());
 ```
 
-<sub>See also [Sprite](./Sprite.md), [Vector2](../structs/Vector2.md), [Rect](../structs/Rect.md),  [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)</sub>
+<sub>See also [Sprite], [Vector2], [Rect],  [Boolean]</sub>
 
-[Back to Sections](../../ReadMe.md)
+[Back to Sections]
+
+<!-- Files -->
+[Quick Start]: Tutorial.md
+[Inputs]: Input.md
+
+<!-- Classes -->
+[Component]: /class/Component.md
+[Animator]: /class/Animator.md
+[Sprite]: /class/Sprite.md
+[Sound]: /class/Sound.md
+[Resource]: /class/Resource.md
+
+<!-- Structs -->
+[Vector2]: /structs/Vector2.md
+[Rect]: /structs/Rect.md
+[Sprite Labels]: /structs/SpriteLabel.md
+
+<!-- Misc -->
+[Back to Sections]: /Home.md
+
+<!-- External Links -->
+[Boolean]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean
+[Number]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number
+[String]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String
+
+[Element]: https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement
+[AudioElement]: https://developer.mozilla.org/en-US/docs/Web/API/HTMLAudioElement
+[Image]: https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement
+[Promise]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
+
+[KeyboardEvent.code]: https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code
+[GamepadButton]: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad/axes

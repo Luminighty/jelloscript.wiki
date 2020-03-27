@@ -1,12 +1,44 @@
-- [Quick Start](Tutorial)
-- [Inputs](Input)
-- [Component](class/Component)
-  - [Animator](class/Animator)
-- [GameObject](class/GameObject)
-- [Resource](class/Resource)
-  - [Sprite](class/Sprite)
-  - [Sound](class/Sound)
-- [Structs](structs/Structs)
-  - [Vector2](structs/Vector2)
-  - [Rect](structs/Rect)
-  - [Sprite Label](structs/SpriteLabel)
+- [Quick Start]
+- [Inputs]
+- [Component]
+  - [Animator]
+- [GameObject]
+- [Resource]
+  - [Sprite]
+  - [Sound]
+- [Structs]
+  - [Vector2]
+  - [Rect]
+  - [Sprite Label]
+
+<!-- Files -->
+[Quick Start]: Tutorial.md
+[Inputs]: Input.md
+
+<!-- Classes -->
+[Component]: /class/Component.md
+[Animator]: /class/Animator.md
+[Sprite]: /class/Sprite.md
+[Sound]: /class/Sound.md
+[Resource]: /class/Resource.md
+
+<!-- Structs -->
+[Vector2]: /structs/Vector2.md
+[Rect]: /structs/Rect.md
+[Sprite Labels]: /structs/SpriteLabel.md
+
+<!-- Misc -->
+[Back to Sections]: /Home.md
+
+<!-- External Links -->
+[Boolean]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean
+[Number]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number
+[String]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String
+
+[Element]: https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement
+[AudioElement]: https://developer.mozilla.org/en-US/docs/Web/API/HTMLAudioElement
+[Image]: https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement
+[Promise]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
+
+[KeyboardEvent.code]: https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code
+[GamepadButton]: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad/axes
