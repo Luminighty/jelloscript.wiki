@@ -6,7 +6,7 @@
 		{
 			"label": "build",
 			"type": "shell",
-			"command": "py mderge.py _raw .",
+			"command": "py mderge.py _raw merged",
 			"isBackground": true,
 			"problemMatcher": [],
 			"presentation": {
