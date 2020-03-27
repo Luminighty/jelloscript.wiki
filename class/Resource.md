@@ -24,21 +24,21 @@ Abstract base class for any DOM element resource. Other resource types should be
 [Inputs]: Input
 
 <!-- Classes -->
-[GameObject]: /class/GameObject
-[Component]: /class/Component
-[Animator]: /class/Animator
-[Sprite]: /class/Sprite
-[Sound]: /class/Sound
-[Resource]: /class/Resource
+[GameObject]: class/GameObject
+[Component]: class/Component
+[Animator]: class/Animator
+[Sprite]: class/Sprite
+[Sound]: class/Sound
+[Resource]: class/Resource
 
 <!-- Structs -->
-[Structs]: /structs/Structs
-[Vector2]: /structs/Vector2
-[Rect]: /structs/Rect
-[Sprite Labels]: /structs/SpriteLabel
+[Structs]: structs/Structs
+[Vector2]: structs/Vector2
+[Rect]: structs/Rect
+[Sprite Labels]: structs/SpriteLabel
 
 <!-- Misc -->
-[Back to Sections]: /Home
+[Back to Sections]: Home
 
 <!-- External Links -->
 [Boolean]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean
