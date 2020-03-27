@@ -110,6 +110,7 @@ the function would return the bottom-right sprite. The label `"down"` points to 
 [Inputs]: Input.md
 
 <!-- Classes -->
+[GameObject]: /class/GameObject.md
 [Component]: /class/Component.md
 [Animator]: /class/Animator.md
 [Sprite]: /class/Sprite.md
@@ -117,6 +118,7 @@ the function would return the bottom-right sprite. The label `"down"` points to 
 [Resource]: /class/Resource.md
 
 <!-- Structs -->
+[Structs]: /structs/Structs.md
 [Vector2]: /structs/Vector2.md
 [Rect]: /structs/Rect.md
 [Sprite Labels]: /structs/SpriteLabel.md

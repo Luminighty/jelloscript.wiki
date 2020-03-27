@@ -60,6 +60,7 @@ let vec = new Vector2({x: 3, y: 5});
 [Inputs]: Input.md
 
 <!-- Classes -->
+[GameObject]: /class/GameObject.md
 [Component]: /class/Component.md
 [Animator]: /class/Animator.md
 [Sprite]: /class/Sprite.md
@@ -67,6 +68,7 @@ let vec = new Vector2({x: 3, y: 5});
 [Resource]: /class/Resource.md
 
 <!-- Structs -->
+[Structs]: /structs/Structs.md
 [Vector2]: /structs/Vector2.md
 [Rect]: /structs/Rect.md
 [Sprite Labels]: /structs/SpriteLabel.md

@@ -9,6 +9,6 @@
 - [Structs]
   - [Vector2]
   - [Rect]
-  - [Sprite Label]
+  - [Sprite Labels]
 
 !include _Links.md

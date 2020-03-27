@@ -75,6 +75,7 @@ The first key represents the input mode where
 [Inputs]: Input.md
 
 <!-- Classes -->
+[GameObject]: /class/GameObject.md
 [Component]: /class/Component.md
 [Animator]: /class/Animator.md
 [Sprite]: /class/Sprite.md
@@ -82,6 +83,7 @@ The first key represents the input mode where
 [Resource]: /class/Resource.md
 
 <!-- Structs -->
+[Structs]: /structs/Structs.md
 [Vector2]: /structs/Vector2.md
 [Rect]: /structs/Rect.md
 [Sprite Labels]: /structs/SpriteLabel.md
