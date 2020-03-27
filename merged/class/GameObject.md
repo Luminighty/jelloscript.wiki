@@ -16,7 +16,7 @@ The super class for every GameObject
 | spriteFlipX | True if the sprite should be flipped on the X axis | [Boolean]
 | spriteFlipY | True if the sprite should be flipped on the Y axis | [Boolean]
 | spriteAlpha | The transparency of the sprite `[0.0 .. 1.0]` | [Number]
-| components | The attached components | [Component][] |
+| components | The attached components | [Component]\[\] |
 
 
 ## Methods
