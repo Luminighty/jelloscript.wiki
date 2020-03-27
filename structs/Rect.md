@@ -63,18 +63,18 @@ let rect3 = new Rect({x: 3, y: 5, w:10, h:12});
 [Inputs]: Input
 
 <!-- Classes -->
-[GameObject]: class/GameObject
-[Component]: class/Component
-[Animator]: class/Animator
-[Sprite]: class/Sprite
-[Sound]: class/Sound
-[Resource]: class/Resource
+[GameObject]: GameObject
+[Component]: Component
+[Animator]: Animator
+[Sprite]: Sprite
+[Sound]: Sound
+[Resource]: Resource
 
 <!-- Structs -->
-[Structs]: structs/Structs
-[Vector2]: structs/Vector2
-[Rect]: structs/Rect
-[Sprite Labels]: structs/SpriteLabel
+[Structs]: Structs
+[Vector2]: Vector2
+[Rect]: Rect
+[Sprite Labels]: SpriteLabel
 
 <!-- Misc -->
 [Back to Sections]: Home
