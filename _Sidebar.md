@@ -1,1 +1,1 @@
-[Quick Start](./Tutorial.md)
+[Quick Start](./Tutorial)
