@@ -13,14 +13,14 @@ const index = Utils.decide([1, 10, 20]);
 // You can pass in the values too, which will pair up with the weights
 // Here the value will be either "rare", "uncommon" or "common"
 const value = Utils.decide([  1,       10,        20], 
-						   ["rare", "uncommon", "common"]);
+                           ["rare", "uncommon", "common"]);
 ```
 
 # moveTowards
 
 ```javascript
 import * as Utils from "./engine/Utils";
-
+// SOON
 ```
 # toDegree/toRadian
 Converts a number between degree and radian

@@ -8,7 +8,7 @@
 [Component]: Component
 [Animator]: Animator
 [Collider]: Collider
-[CollisionCheckMethod]: Collider
+[CollisionCheckMethod]: Collider#CollisionCheckMethod
 [BoxCollider]: BoxCollider
 [ParticleSystem]: ParticleSystem
 
