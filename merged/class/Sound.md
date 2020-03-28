@@ -52,6 +52,7 @@ sound.play();
 [Component]: Component
 [Animator]: Animator
 [Collider]: Collider
+[CollisionCheckMethod]: Collider
 [BoxCollider]: BoxCollider
 [ParticleSystem]: ParticleSystem
 
@@ -72,6 +73,7 @@ sound.play();
 [NetworkManager]: NetworkManager
 [Debug]: Debug
 [Utils]: Utils
+[asFunction]: Utils#asFunction
 
 
 <!-- External Links -->

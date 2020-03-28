@@ -63,6 +63,7 @@ let vec = new Vector2({x: 3, y: 5});
 [Component]: Component
 [Animator]: Animator
 [Collider]: Collider
+[CollisionCheckMethod]: Collider
 [BoxCollider]: BoxCollider
 [ParticleSystem]: ParticleSystem
 
@@ -83,6 +84,7 @@ let vec = new Vector2({x: 3, y: 5});
 [NetworkManager]: NetworkManager
 [Debug]: Debug
 [Utils]: Utils
+[asFunction]: Utils#asFunction
 
 
 <!-- External Links -->

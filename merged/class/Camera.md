@@ -1,24 +1,47 @@
-<sub>Extends []</sub>
+<sub>Extends [Component]</sub>
 
-<sub>Implementing classes: []</sub>
-
-A short description of the object
-
-## Properties
-| Name | Description | Type |
-| --- | --- | --- |
-|  |  |  |
+The object that renders the world for the player to see. Used if you want to scroll the screen, or to follow objects.
 
 ## Methods
 | Name | Description | Returns |
 | --- | --- | --- |
-|  |  |  |
+| toScreenPosition | Converts a world position to screen position | [Vector2] |
+| toWorldPosition | Converts a screen position to world position | [Vector2] |
+
+## Static Properties
+| Name | Description | Type |
+| --- | --- | --- |
+| main | The main camera used for rendering | [Camera] |
+
+## Static Methods
+| Name | Description | Returns |
+| --- | --- | --- |
+| toScreenPosition | Converts a world position to screen position using the main camera | [Vector2] |
+| toWorldPosition | Converts a screen position to world position using the main camera | [Vector2] |
+
+> If a main camera doesn't exist, then these functions return the same [Vector2]
 
 ## Usage Example:
 ```javascript
-
+/*
+	isMainCamera : Boolean
+		Whenever to set the main camera to be this new one.
+		By default it's false
+*/
+const camera = new Camera(isMainCamera);
 ```
-<sub>See also []</sub>
+> Since this is a component, you have to attach it to a GameObject.
+```javascript
+class Player extends GameObject {
+	constructor() {
+		super();
+
+		// Attach a camera to the player and set it to be the main camera
+		this.camera = this.addComponent(new Camera(true));
+	}
+}
+```
+<sub>See also [Component], [Vector2]</sub>
 
 [Back to Sections]
 
@@ -32,6 +55,7 @@ A short description of the object
 [Component]: Component
 [Animator]: Animator
 [Collider]: Collider
+[CollisionCheckMethod]: Collider
 [BoxCollider]: BoxCollider
 [ParticleSystem]: ParticleSystem
 
@@ -52,6 +76,7 @@ A short description of the object
 [NetworkManager]: NetworkManager
 [Debug]: Debug
 [Utils]: Utils
+[asFunction]: Utils#asFunction
 
 
 <!-- External Links -->

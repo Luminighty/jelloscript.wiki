@@ -74,6 +74,7 @@ GameObject.init(new Player());
 [Component]: Component
 [Animator]: Animator
 [Collider]: Collider
+[CollisionCheckMethod]: Collider
 [BoxCollider]: BoxCollider
 [ParticleSystem]: ParticleSystem
 
@@ -94,6 +95,7 @@ GameObject.init(new Player());
 [NetworkManager]: NetworkManager
 [Debug]: Debug
 [Utils]: Utils
+[asFunction]: Utils#asFunction
 
 
 <!-- External Links -->

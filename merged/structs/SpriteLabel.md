@@ -11,7 +11,7 @@ The keys are required to be uppercase. (0,0) is the top-left sprite.
 ```javascript
 let spriteLabel = {
 	"WALK": {x:0, y:0},
-	"RUN": {x:1, y:0},
+	"RUN":  {x:1, y:0},
 	"IDLE": {x:3, y:1}
 }; 
 ```
@@ -29,6 +29,7 @@ let spriteLabel = {
 [Component]: Component
 [Animator]: Animator
 [Collider]: Collider
+[CollisionCheckMethod]: Collider
 [BoxCollider]: BoxCollider
 [ParticleSystem]: ParticleSystem
 
@@ -49,6 +50,7 @@ let spriteLabel = {
 [NetworkManager]: NetworkManager
 [Debug]: Debug
 [Utils]: Utils
+[asFunction]: Utils#asFunction
 
 
 <!-- External Links -->

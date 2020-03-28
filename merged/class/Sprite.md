@@ -115,6 +115,7 @@ the function would return the bottom-right sprite. The label `"down"` points to 
 [Component]: Component
 [Animator]: Animator
 [Collider]: Collider
+[CollisionCheckMethod]: Collider
 [BoxCollider]: BoxCollider
 [ParticleSystem]: ParticleSystem
 
@@ -135,6 +136,7 @@ the function would return the bottom-right sprite. The label `"down"` points to 
 [NetworkManager]: NetworkManager
 [Debug]: Debug
 [Utils]: Utils
+[asFunction]: Utils#asFunction
 
 
 <!-- External Links -->

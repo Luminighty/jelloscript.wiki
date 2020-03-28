@@ -28,6 +28,7 @@ Abstract base class for any DOM element resource. Other resource types should be
 [Component]: Component
 [Animator]: Animator
 [Collider]: Collider
+[CollisionCheckMethod]: Collider
 [BoxCollider]: BoxCollider
 [ParticleSystem]: ParticleSystem
 
@@ -48,6 +49,7 @@ Abstract base class for any DOM element resource. Other resource types should be
 [NetworkManager]: NetworkManager
 [Debug]: Debug
 [Utils]: Utils
+[asFunction]: Utils#asFunction
 
 
 <!-- External Links -->

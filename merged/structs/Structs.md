@@ -3,7 +3,7 @@ Some often used structs, they have classes, however sometimes it's easier to use
 Avaliable structs:
  - [Vector2]
  - [Rect]
- - [Sprite Label]
+ - [Sprite Labels]
 
 
 [Back to Sections]
@@ -18,6 +18,7 @@ Avaliable structs:
 [Component]: Component
 [Animator]: Animator
 [Collider]: Collider
+[CollisionCheckMethod]: Collider
 [BoxCollider]: BoxCollider
 [ParticleSystem]: ParticleSystem
 
@@ -38,6 +39,7 @@ Avaliable structs:
 [NetworkManager]: NetworkManager
 [Debug]: Debug
 [Utils]: Utils
+[asFunction]: Utils#asFunction
 
 
 <!-- External Links -->

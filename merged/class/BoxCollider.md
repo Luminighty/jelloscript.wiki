@@ -1,24 +1,50 @@
-<sub>Extends []</sub>
+<sub>Extends [Collider]</sub>
 
-<sub>Implementing classes: []</sub>
-
-A short description of the object
+A collider that uses rect as it's bounds
 
 ## Properties
 | Name | Description | Type |
 | --- | --- | --- |
-|  |  |  |
+| size | The size of the box | [Vector2] |
+| offset | The offset for the box (`[0,0]` means it's centered) | [Vector2] |
 
-## Methods
-| Name | Description | Returns |
-| --- | --- | --- |
-|  |  |  |
+## Usage Example:
 
 ## Usage Example:
 ```javascript
+import GameObject from './engine/GameObject';
+import { colliderTags } from './Config';
+import BoxCollider from './engine/BoxCollider';
 
+class Player extends GameObject {
+	constructor() {
+		super();
+
+		/*
+			Since Collider is an abstract class, we have to instantiate one of it's implementing classes.
+
+			colliderTag : String
+				One of the values from colliderTags
+			size : Vector2
+				The size of the collider
+			offset : Vector2
+				Offset for the collider. [0,0] means it's centered
+				Default: [0,0]
+			isTrigger : Boolean
+				Sets the isTrigger variable
+				Default: false
+			collisionCheckMethod : CollisionCheckMethod
+				When to update the collider
+				Default: ON_MOVED
+		*/
+		const collider = new BoxCollider(colliderTag, size, offset, isTrigger, collisionCheckMethod);
+
+		// We have to attach it to the player
+		this.addComponent(collider);
+	}
+}
 ```
-<sub>See also []</sub>
+<sub>See also [Collider], [CollisionCheckMethod], [String], [Vector2], [Rect], [Boolean], [Number]</sub>
 
 [Back to Sections]
 
@@ -32,6 +58,7 @@ A short description of the object
 [Component]: Component
 [Animator]: Animator
 [Collider]: Collider
+[CollisionCheckMethod]: Collider
 [BoxCollider]: BoxCollider
 [ParticleSystem]: ParticleSystem
 
@@ -52,6 +79,7 @@ A short description of the object
 [NetworkManager]: NetworkManager
 [Debug]: Debug
 [Utils]: Utils
+[asFunction]: Utils#asFunction
 
 
 <!-- External Links -->

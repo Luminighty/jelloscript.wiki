@@ -38,7 +38,7 @@ let anim = new Animator(gameObject, sprite, spriteRect);
 
 ### Real Example
 ```javascript
-class PlayerAnimator extends Component {
+class PlayerAnimator extends Animator {
 	constructor() {
 		super(null, sprite, sprite.getSpriteRect(0,0));
 		this.movement = Vector2.zero;
@@ -60,8 +60,45 @@ class PlayerAnimator extends Component {
 
 ### getKeyFrameValues
 ```javascript
-// MISSING DOCUMENTATION
+class PlayerAnimator extends Animator {
+	
+	// ...
+
+	animate() {
+		// This will set the localposition.x value for the player.
+		this.gameObject.localPosition.x = getKeyFrameValues(
+			[0, 40, 80, 120],	// Keyframe positions
+			[0,  2, -3,   0],	// Keyframe values (Returns the current value)
+			0,					// Offset in ticks
+			Animator.PROGRESSIONS.linear	// The function used for inbetweens
+		);
+	}
+}
+
+// You can also pass your own functions.
+
+/**
+ * 	lastValue : Number
+ * 			The previous keyframe value
+ * 	nextValue : Number
+ * 			The keyframe value the animator approaches
+ * 	percentage : The progress between the two values
+ * */
+function myProgression(lastValue, nextValue, percentage) {
+	// This is the linear progression function
+	const delta = nextValue - lastValue;
+	return lastValue + (delta * percentage);
+}
 ```
+To help you visualize it, the animator will return these values using the current tick.
+
+<a href="img/keyframevalue_graph_big.png" target="_blank">
+	<img src="img/keyframevalue_graph.png" alt="Graph with the nodes [(0,0), (40,2), (80,-3), (120,0)]" />
+</a>
+
+> X axis - Frames  
+> Y axis - Values
+
 <sub>See also [Component], [Sprite], [Rect], [Number], [GameObject], [Rect]</sub>
 
 [Back to Sections]
@@ -76,6 +113,7 @@ class PlayerAnimator extends Component {
 [Component]: Component
 [Animator]: Animator
 [Collider]: Collider
+[CollisionCheckMethod]: Collider
 [BoxCollider]: BoxCollider
 [ParticleSystem]: ParticleSystem
 
@@ -96,6 +134,7 @@ class PlayerAnimator extends Component {
 [NetworkManager]: NetworkManager
 [Debug]: Debug
 [Utils]: Utils
+[asFunction]: Utils#asFunction
 
 
 <!-- External Links -->

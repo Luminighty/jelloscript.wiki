@@ -15,8 +15,8 @@ import {Rect} from './engine/Struct';
 let rect1 = new Rect(3, 5, 10, 12);
 // It is possible to use an array for the constructor
 let rect2 = new Rect([3, 5, 10, 12]);
-// You can convert the other to a class
-let rect3 = new Rect({x: 3, y: 5, w:10, h:12});
+// You can even convert an object to a Rect
+let rect3 = new Rect({x: 3, y: 5, w: 10, h: 12});
 ```
 
 ## Properties
@@ -41,7 +41,7 @@ let rect3 = new Rect({x: 3, y: 5, w:10, h:12});
 ## Methods
 | Name | Description | Returns |
 | --- | --- | --- |
-| multiply | Multiplies the rect with the number using type | Rect |
+| multiply | Multiplies the rect with the number using type | [Rect] |
 | contains | Returns true if the rect contains the 'other' rect | [Boolean] |
 | intersects | Returns true if the rect intersects the 'other' rect | [Boolean] |
 
@@ -49,8 +49,8 @@ let rect3 = new Rect({x: 3, y: 5, w:10, h:12});
 ## Static methods
 | Name | Description | Returns |
 | --- | --- | --- |
-| initFromPositions | Creates a rect with 2 position | Rect |
-| zero | Shorthand for new Rect(0,0,0,0) | Rect |
+| initFromPositions | Creates a rect with 2 position | [Rect] |
+| zero | Shorthand for new Rect(0,0,0,0) | [Rect] |
 
 <sub>See also [Number], [Boolean], [Vector2]</sub>
 
@@ -66,6 +66,7 @@ let rect3 = new Rect({x: 3, y: 5, w:10, h:12});
 [Component]: Component
 [Animator]: Animator
 [Collider]: Collider
+[CollisionCheckMethod]: Collider
 [BoxCollider]: BoxCollider
 [ParticleSystem]: ParticleSystem
 
@@ -86,6 +87,7 @@ let rect3 = new Rect({x: 3, y: 5, w:10, h:12});
 [NetworkManager]: NetworkManager
 [Debug]: Debug
 [Utils]: Utils
+[asFunction]: Utils#asFunction
 
 
 <!-- External Links -->
