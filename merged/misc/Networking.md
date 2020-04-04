@@ -1,24 +1,69 @@
-# EmptySection
-<sub>Extends []</sub>
 
-<sub>Implementing classes: []</sub>
+The NetworkManager is a collection of functions used for handling the online part of the game.
 
-A short description of the object
-
-## Properties
-| Name | Description | Type |
-| --- | --- | --- |
-|  |  |  |
-
-## Methods
-| Name | Description | Returns |
-| --- | --- | --- |
-|  |  |  |
-
-## Usage Example:
 ```javascript
+import NetworkManager from "./engine/Networking";
 
+NetworkManager.host(lobbyName, options = {}, connectionLimit = 8);
+
+// One of the lobbies found in NetworkManager.lobbies
+NetworkManager.connect(lobby);
 ```
+
+## Lobbies
+
+```javascript
+import NetworkManager from "./engine/Networking";
+
+
+const storedLobbies = NetworkManager.lobbies;
+
+
+NetworkManager.refreshLobbies(options);
+
+
+NetworkManager.onLobbiesRefreshed(onRefreshed);
+
+function onRefreshed(lobbies) {
+	console.log(lobbies);
+}
+```
+
+## States
+```javascript
+import NetworkManager from "./engine/Networking";
+
+NetworkManager.setStateGetter(function() {
+	return {...};	// The current state of the world
+});
+
+NetworkManager.setStateSetter(function(state) {
+	// Set the state of the world from the variable 'state'
+	// It's the same as the one returned from setStateGetter
+});
+
+NetworkManager.updateState();
+```
+## Messaging
+```javascript
+import NetworkManager from "./engine/Networking";
+
+NetworkManager.onMessage(type, function(...) {
+
+});
+
+NetworkManager.sendMessage(type, ...additionaldata);
+```
+
+```javascript
+import NetworkManager from "./engine/Networking";
+
+if (NetworkManager.isOnline()) {
+	// This block runs if socket.io was found
+}
+```
+
+
 <sub>See also []</sub>
 
 [Back to Sections]
@@ -68,4 +113,4 @@ A short description of the object
 [Promise]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
 
 [KeyboardEvent.code]: https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code
-[GamepadButton]: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad/axes
+[GamepadButton]: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad

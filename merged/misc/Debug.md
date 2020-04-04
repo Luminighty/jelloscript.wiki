@@ -1,25 +1,14 @@
-# EmptySection
-<sub>Extends []</sub>
 
-<sub>Implementing classes: []</sub>
+## drawRect
 
-A short description of the object
+Draws a rect with the specified color.
+> Currently it's relative to the canvas, not the camera. This will be fixed soon!
 
-## Properties
-| Name | Description | Type |
-| --- | --- | --- |
-|  |  |  |
-
-## Methods
-| Name | Description | Returns |
-| --- | --- | --- |
-|  |  |  |
-
-## Usage Example:
 ```javascript
-
+import * as Debug from "./engine/Debug";
+Debug.drawRect(x, y, w, h, color = "red", time = 1);
 ```
-<sub>See also []</sub>
+
 
 [Back to Sections]
 
@@ -68,4 +57,4 @@ A short description of the object
 [Promise]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
 
 [KeyboardEvent.code]: https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code
-[GamepadButton]: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad/axes
+[GamepadButton]: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad

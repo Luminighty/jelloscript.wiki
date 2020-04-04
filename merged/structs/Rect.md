@@ -101,4 +101,4 @@ let rect3 = new Rect({x: 3, y: 5, w: 10, h: 12});
 [Promise]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
 
 [KeyboardEvent.code]: https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code
-[GamepadButton]: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad/axes
+[GamepadButton]: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad

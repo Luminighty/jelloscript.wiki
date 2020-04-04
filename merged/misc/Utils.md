@@ -13,14 +13,30 @@ const index = Utils.decide([1, 10, 20]);
 // You can pass in the values too, which will pair up with the weights
 // Here the value will be either "rare", "uncommon" or "common"
 const value = Utils.decide([  1,       10,        20], 
-                           ["rare", "uncommon", "common"]);
+						   ["rare", "uncommon", "common"]);
 ```
 
 # moveTowards
+Calculates a position between the two values moving no farther than the distance specified by maxDelta
 
 ```javascript
 import * as Utils from "./engine/Utils";
-// SOON
+
+let current = 3;
+let target = 5;
+let maxDelta = 1;
+Utils.moveTowards(current, target, maxDelta) // 4
+
+// If the maxDelta is bigger than the delta, it returns the target
+maxDelta = 10;
+Utils.moveTowards(current, target, maxDelta) // 5
+
+
+// It supports Vector2 too
+current = new Vector2(0, 0);
+target =  new Vector2(3, 0);
+maxDelta = 1;
+Utils.moveTowards(current, target, maxDelta) // new Vector2(1, 0)
 ```
 # toDegree/toRadian
 Converts a number between degree and radian
@@ -141,4 +157,4 @@ Utils.clearGameInterval(interval);
 [Promise]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
 
 [KeyboardEvent.code]: https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code
-[GamepadButton]: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad/axes
+[GamepadButton]: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad

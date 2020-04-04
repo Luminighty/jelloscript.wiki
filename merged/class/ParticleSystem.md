@@ -15,7 +15,7 @@ Used for creating (usually) random visual effects.
 | nextIndex | Selects the next particle to spawn | [Number] |
 | addParticle | Pushes a particle into the particles array |  |
 
-> The particle system uses [asFunction] for most of the properties (See `Type | Function` type). You can decide to pass either a value, which will then be used, or a callback which will be called an excepts a value of the same type to be returned. 
+> The particle system uses asFunction for most of the properties (See `Type | Function` type). You can decide to pass either a value, which will then be used, or a callback which will be called an excepts a value of the same type to be returned. 
 
 ## Usage Example:
 ```javascript
@@ -134,4 +134,4 @@ const particle = new Particle({
 [Promise]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
 
 [KeyboardEvent.code]: https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code
-[GamepadButton]: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad/axes
+[GamepadButton]: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad

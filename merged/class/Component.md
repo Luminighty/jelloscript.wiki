@@ -54,6 +54,9 @@ class MyComponent extends Component {
 ```
 
 ### Collisions
+
+Each component has a function that's called whenever some kind of collision occurs.
+
 > onCollisionStay, onCollisionExit, onTriggerEnter, onTriggerStay, onTriggerExit are used the same way.
 ```javascript
 
@@ -118,4 +121,4 @@ class MyComponent extends Component {
 [Promise]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
 
 [KeyboardEvent.code]: https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code
-[GamepadButton]: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad/axes
+[GamepadButton]: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad

@@ -1,48 +1,115 @@
 The input manager contains the input keys the player can use.
-To configure it open `input.js` and scroll to the bottom.
+To configure it open `Input.js`
+
 ## Buttons
 A dictionary consisting the possible keys. Just insert new entries to add more buttons.
 ```javascript
-/*	
-	name : String
-			Has to be the same as the button's key in the Buttons dictionary
-	defaultKey : KeyboardEvent.code
-			The default keyboard setting.
-	defaultButton : Number
-			The default index for the gamepad's buttons
-*/
-let btn = new Button(name, defaultKey, defaultButton);
-
-export let Buttons = {
-	A: new Button("A", "KeyX", 0), 
-	B: new Button("B", "KeyC", 1),
-	X: new Button("X", "KeyS", 2),
-	Y: new Button("Y", "KeyD", 3),
+export const Buttons = {
+	A: new Button(), 
+	B: new Button(),
+	X: new Button(),
+	Y: new Button()
 }
 ```
 
 ## Axes
 A dictionary consisting the possible axes. Just insert new entries to add more axes.
 ```javascript
-/*	
-	name : String
-			Has to be the same as the axis' key in the Axes dictionary
-	positiveKey : KeyboardEvent.code
-			The default key for the positive value
-	negativeKey : KeyboardEvent.code
-			The default key for the negative value
-	gamepadAxis : Number
-			The index of the gamepad's axes array
-*/
-let axis = new Axis(name, positiveKey, negativeKey, gamepadAxis);
-
-export let Axes = {
-	Horizontal: new Axis("Horizontal", "ArrowRight", "ArrowLeft", 0),
-	Vertical: new Axis("Vertical", "ArrowDown", "ArrowUp", 1)
+export const Axes = {
+	Horizontal: new Axis(),
+	Vertical:   new Axis()
 }
 ```
 
-## axisConfig
+## KeyboardControls 
+
+This sets the default keyboard keys used for buttons and axes. For the possible values see [KeyboardEvent.code]. The keys should be the same as defined in `Buttons` and `Axes`.
+
+Each object in the array define a player or the alias buttons.
+
+```javascript
+export const DefaultKeyboardControls = [
+	{
+		// Player 1
+		Buttons: {
+			A: "KeyX",
+			B: "KeyY",
+		},
+		Axes: {
+			Horizontal: AxisKeys("ArrowRight", "ArrowLeft"),
+			Vertical:   AxisKeys("ArrowDown",  "ArrowUp"  ),
+		}
+	},
+	{
+		// Player 2
+	}
+];
+```
+
+## GamepadControls 
+
+This sets the default gamepad buttons used. For the possible values see [GamepadButton]. The keys should be the same as defined in `Buttons` and `Axes`.
+
+```javascript
+export const DefaultGamepadControls = {
+	Buttons: {
+		A: 0,
+		B: 1
+	},
+	Axes: {
+		Horizontal: 0,
+		Vertical: 1
+	}
+};
+```
+
+## TouchControls
+
+This sets the layout for the Touch Controller. An array of object that defines the HTMLElements for `Buttons` and `Axes`. 
+
+### type
+Can be either `"Axis"` or `"Button"`
+### key
+The input's name.
+ - For buttons it's a string  
+ - For axes it's a pair of strings. First being horizontal, the second being vertical
+### image: 
+The source of the [Image]
+### css
+The styles as a string
+
+```javascript
+export const TouchInputs = [
+	{
+		type: "Axis",
+		key: ["Horizontal", "Vertical"],
+		image: "./media/input/axis.png",
+		css: `
+			left: 100px;
+			bottom: 50px;
+			position: absolute;
+			background-color: #ffffff3d;
+			border-radius: 9999px;
+			z-index: 100;`
+	},
+	{
+		type: "Button",
+		key: "A",
+		image: "./media/input/btn_a.png",
+		css: `
+			right: 50px;
+			bottom: 50px;
+			position: absolute;
+			background-color: #ffffff3d;
+			border-radius: 9999px;
+			z-index: 100;`
+	},
+	// ...
+];
+```
+
+
+## Axis Config
 
 ```javascript
 let axisConfig = {
@@ -63,6 +130,31 @@ Smaller numbers mean faster in this context
 
 The first key represents the input mode where
 { GAMEPAD: 0, KEYBOARD: 1 }
+
+
+## Mouse Config
+
+### allowOutsideMousePosition
+True if the game should receive mouse inputs from outside the canvas
+
+```javascript
+export const mouseConfig = {
+	allowOutsideMousePosition: false
+};
+```
+
+## Network Config
+
+### enabled
+
+
+```javascript
+export const networkConfig = {
+	enabled: true,
+	host: "http://localhost",
+	defaultConnectionLimit: 4,
+};
+```
 
 <sub>See also [KeyboardEvent.code], [GamepadButton]</sub>
 
@@ -113,4 +205,4 @@ The first key represents the input mode where
 [Promise]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
 
 [KeyboardEvent.code]: https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code
-[GamepadButton]: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad/axes
+[GamepadButton]: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad

@@ -45,8 +45,8 @@ let vec = new Vector2({x: 3, y: 5});
 | left | Shorthand for new Vector(-1,0) | [Vector2] |
 | up | Shorthand for new Vector(0,1) | [Vector2] |
 | down | Shorthand for new Vector(0,-1) | [Vector2] |
-| dot | Calculates the dot product of 2 vectors (x1\*x2 + y1\*y2) | Number |
-| angle | Calculates the angle between 2 vectors | Number |
+| dot | Calculates the dot product of 2 vectors (x1\*x2 + y1\*y2) | [Number] |
+| angle | Calculates the angle between 2 vectors | [Number] |
 | moveTowards | Calculates a position between the two values moving no farther than the distance specified by maxDelta | [Vector2] |
 
 <sub>See also [Number], [Structs]</sub>
@@ -98,4 +98,4 @@ let vec = new Vector2({x: 3, y: 5});
 [Promise]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
 
 [KeyboardEvent.code]: https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code
-[GamepadButton]: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad/axes
+[GamepadButton]: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad
