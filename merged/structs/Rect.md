@@ -84,7 +84,7 @@ let rect3 = new Rect({x: 3, y: 5, w: 10, h: 12});
 [Back to Sections]: Home
 [EventHandler]: EventHandler
 [Camera]: Camera
-[NetworkManager]: NetworkManager
+[NetworkManager]: Networking
 [Debug]: Debug
 [Utils]: Utils
 [asFunction]: Utils#asFunction

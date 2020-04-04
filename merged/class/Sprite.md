@@ -133,7 +133,7 @@ the function would return the bottom-right sprite. The label `"down"` points to 
 [Back to Sections]: Home
 [EventHandler]: EventHandler
 [Camera]: Camera
-[NetworkManager]: NetworkManager
+[NetworkManager]: Networking
 [Debug]: Debug
 [Utils]: Utils
 [asFunction]: Utils#asFunction

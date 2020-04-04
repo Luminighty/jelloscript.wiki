@@ -40,7 +40,7 @@ Debug.drawRect(x, y, w, h, color = "red", time = 1);
 [Back to Sections]: Home
 [EventHandler]: EventHandler
 [Camera]: Camera
-[NetworkManager]: NetworkManager
+[NetworkManager]: Networking
 [Debug]: Debug
 [Utils]: Utils
 [asFunction]: Utils#asFunction

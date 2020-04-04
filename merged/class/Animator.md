@@ -131,7 +131,7 @@ To help you visualize it, the animator will return these values using the curren
 [Back to Sections]: Home
 [EventHandler]: EventHandler
 [Camera]: Camera
-[NetworkManager]: NetworkManager
+[NetworkManager]: Networking
 [Debug]: Debug
 [Utils]: Utils
 [asFunction]: Utils#asFunction

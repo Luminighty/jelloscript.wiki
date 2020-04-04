@@ -117,7 +117,7 @@ const particle = new Particle({
 [Back to Sections]: Home
 [EventHandler]: EventHandler
 [Camera]: Camera
-[NetworkManager]: NetworkManager
+[NetworkManager]: Networking
 [Debug]: Debug
 [Utils]: Utils
 [asFunction]: Utils#asFunction
