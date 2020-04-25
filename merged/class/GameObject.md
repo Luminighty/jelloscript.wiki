@@ -27,7 +27,7 @@ The super class for every GameObject
 | addComponent | Attaches the component passed as a parameter to the gameobject | [Component]
 | removeComponent | Removes the attached component from the gameobject |
 | getComponent | Returns a component of the type passed that's attached to a gameobject (otherwise null) | [Component]
-| getComponents | Returns every attached component of the type passed | [Component][]
+| getComponents | Returns every attached component of the type passed | [Component]\[]
 | onEnabled | Called whenever the object was active and got disabled. Note it isn't called on initialization. Use the constructor for that |
 | onDisabled | Called whenever the object was deactive and got activated |
 | onHidden | Called whenever the object was shown and got hidden |
